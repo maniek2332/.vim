@@ -20,6 +20,10 @@ return {
       vim.api.nvim_set_hl(0, 'DapBreakpointLine', { ctermbg = 0, bg = '#31353f' })
       vim.api.nvim_set_hl(0, 'DapLogPointLine', { ctermbg = 0, bg = '#31353f' })
       vim.api.nvim_set_hl(0, 'DapStoppedLine', { ctermbg = 0, bg = '#31353f' })
+
+      vim.api.nvim_set_hl(0, 'CodeDiffCharDelete', { ctermbg = 0, bg = '#491a35' })
+      vim.api.nvim_set_hl(0, 'CodeDiffCharInsert', { ctermbg = 0, bg = '#0a4048' })
+
       vim.cmd([[highlight LineNr guibg=NONE]])
 
       -- Background for inactive windows
