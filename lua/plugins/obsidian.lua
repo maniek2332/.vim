@@ -3,9 +3,15 @@
 -- TAG:obsidian
 -- TAG:text-editing
 
+local vault_path = "~/Nextcloud/Obsidian/Personal"
+
 return {
   "obsidian-nvim/obsidian.nvim",
   version = "*", -- recommended, use latest release instead of latest commit
+  -- Don't load the plugin at all on machines without the vault.
+  cond = function()
+    return vim.fn.isdirectory(vim.fn.expand(vault_path)) == 1
+  end,
   ft = "markdown",
   cmd = { "Obsidian" },
   -- Replace the above line with this if you only want to load obsidian.nvim for markdown files in your vault:
@@ -24,7 +30,7 @@ return {
       workspaces = {
         {
           name = "Personal",
-          path = "~/Nextcloud/Obsidian/Personal",
+          path = vault_path,
         },
       },
 
