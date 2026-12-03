@@ -90,6 +90,7 @@ vim.api.nvim_create_autocmd(
 --   end
 -- end))
 
+require("config.error_log").setup()
 require("config.lazy")
 require("config.launchers")
 require("config.mappings")
