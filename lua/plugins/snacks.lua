@@ -54,8 +54,8 @@ return {
     end,
     keys = {
       -- File Navigation
-      { "<C-p>p", function() Snacks.picker.smart(picker_smart_opts) end, desc = "Find files/buffers (smart)" },
-      { "<C-p><C-p>", function() Snacks.picker.smart(picker_smart_opts) end, desc = "Find files/buffers (smart)" },
+      { "<C-p>p", function() Snacks.picker.smart(vim.deepcopy(picker_smart_opts)) end, desc = "Find files/buffers (smart)" },
+      { "<C-p><C-p>", function() Snacks.picker.smart(vim.deepcopy(picker_smart_opts)) end, desc = "Find files/buffers (smart)" },
       { "<C-p>,", function() Snacks.picker() end, desc = "Snacks builtin pickers" },
       { "<C-p>b", function() Snacks.picker.buffers() end, desc = "Pick buffers" },
       { "<C-p>o", function() Snacks.picker.recent() end, desc = "Pick from previously opened files" },
